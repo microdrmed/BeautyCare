@@ -166,6 +166,6 @@ The App lets you control your Beauty Device over Bluetooth, see your usage recor
 
 17.1 If you have any questions about these Terms, or run into any difficulty using MDr. Care and the Beauty Device, please get in touch at any time. We are happy to help. Customer service email: sales@microdrmed.com
 
-17.2 MicroDoctor Biomedical Corporation　Address: [No. 20-1, Guangfu N. Rd., Hukou Township, Hsinchu County 303036 , Taiwan]　Telephone: [+886-3-597-2000]
+17.2 MicroDoctor Biomedical Corporation　Address: No. 20-1, Guangfu N. Rd., Hukou Township, Hsinchu County 303036, Taiwan.　Telephone: +886-3-597-2000
 
 17.3 We value your feedback and ideas, as they help us improve our products, so please feel free to share them with us.
