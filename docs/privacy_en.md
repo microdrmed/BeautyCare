@@ -184,4 +184,4 @@ There is no account, no cloud sync and no push notification. The App goes online
 
 15.1 We have a personal data protection officer. If you have any questions about this Policy or your personal data, or want to use the rights described in Section 11, please email us, in Chinese or English: sales@microdrmed.com
 
-15.2 MicroDoctor Biomedical Corporation　Address: No. 20-1, Guangfu N. Rd., Hukou Township, Hsinchu County 303036 , Taiwan
+15.2 MicroDoctor Biomedical Corporation　Address: No. 20-1, Guangfu N. Rd., Hukou Township, Hsinchu County 303036, Taiwan.
